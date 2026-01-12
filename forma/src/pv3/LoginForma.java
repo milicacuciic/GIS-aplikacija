@@ -46,6 +46,10 @@ public class LoginForma extends JDialog {
 
     private void onOK() {
         // add your code here
+        if (usernameTextField.getText().isEmpty() || passwordTextFieldTextField.getText().isEmpty()) {
+            JOptionPane.showMessageDialog(this, "Unesite sve vrednosti", "Upozorenje", JOptionPane.WARNING_MESSAGE);
+
+        }
         dispose();
     }
 
